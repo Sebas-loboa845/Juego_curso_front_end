@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Memoria</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1> Juego de Memoria</h1>
+
+        <div class="panel">
+
+            <label>Dificultad</label>
+
+            <select id="dificultad">
+                <option value="facil">Facil</option>
+                <option value="medio">Medio</option>
+                <option value="dificil">Dificil</option>
+                <option value="experto">Experto</option>
+            </select>
+
+            <button id="btnIniciar">
+                Iniciar
+            </button>
+
+            <button id="btnReiniciar">
+                Reiniciar
+            </button>
+
+        </div>
+
+        <div class="informacion">
+
+            <div>
+                <strong>Tiempo</strong>
+                <p id="tiempo">0</p>
+            </div>
+
+            <div>
+                <strong>Movimientos</strong>
+                <p id="movimientos">0</p>
+            </div>
+
+            <div>
+                <strong>Puntaje</strong>
+                <p id="puntaje">0</p>
+            </div>
+
+        </div>
+
+        <div id="tablero" class="tablero">
+
+        </div>
+
+        <div class="ranking">
+
+            <h2> Top 10 Jugadores</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>#</th>
+                        <th>Jugador</th>
+                        <th>Puntaje</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="ranking">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="const tablero = document.js"></script>
+
+</body>
+
+</html>
